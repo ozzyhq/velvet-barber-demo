@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Velvet Barber premium erkek bakım ve saç tasarımı.">
+    <title>Velvet Barber | Premium Erkek Bakımı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#anasayfa" class="logo">VELVET<span>BARBER.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+
+    <nav id="navbar">
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#iletisim" class="nav-button">Randevu Al</a>
+    </nav>
+</header>
+
+<section class="hero" id="anasayfa">
+    <div class="hero-content">
+        <p class="subtitle">PREMIUM BARBER EXPERIENCE</p>
+        <h1>Tarzını<br><span>Yeniden Yarat.</span></h1>
+        <p>Saç ve sakal bakımında modern dokunuşlarla tanış.</p>
+
+        <div class="hero-buttons">
+            <a href="#iletisim" class="button">Randevu Oluştur →</a>
+            <a href="#hizmetler" class="outline-button">Hizmetleri İncele</a>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="hizmetler">
+    <p class="subtitle">KENDİNE ZAMAN AYIR</p>
+    <h2>Hizmetlerimiz</h2>
+
+    <div class="cards">
+        <article class="service-card reveal">
+            <div class="service-icon">✂</div>
+            <h3>Saç Kesimi</h3>
+            <p>Yüz hatlarına uygun modern ve klasik saç tasarımı.</p>
+            <strong>250 TL</strong>
+        </article>
+
+        <article class="service-card reveal">
+            <div class="service-icon">♛</div>
+            <h3>Sakal Bakımı</h3>
+            <p>Profesyonel şekillendirme ve özenli bakım.</p>
+            <strong>150 TL</strong>
+        </article>
+
+        <article class="service-card reveal">
+            <div class="service-icon">★</div>
+            <h3>Premium Paket</h3>
+            <p>Saç, sakal ve yüz bakımı bir arada.</p>
+            <strong>450 TL</strong>
+        </article>
+    </div>
+</section>
+
+<section class="about" id="hakkimizda">
+    <div class="about-image"></div>
+
+    <div class="about-content">
+        <p class="subtitle">BİR BERBERDEN FAZLASI</p>
+        <h2>Tarzın senin<br><span>imzan olsun.</span></h2>
+        <p>
+            Velvet Barber olarak amacımız sadece saç kesmek değil,
+            kendini daha iyi hissetmeni sağlamak.
+        </p>
+        <a href="#iletisim" class="button">Bize Ulaş</a>
+    </div>
+</section>
+
+<section class="gallery" id="galeri">
+    <p class="subtitle">TARZINI KEŞFET</p>
+    <h2>Galerimiz</h2>
+
+    <div class="gallery-grid">
+        <img loading="lazy" alt="Berber salonu"
+             src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80">
+
+        <img loading="lazy" alt="Berber ekipmanları"
+             src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80">
+
+        <img loading="lazy" alt="Berber çalışması"
+             src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80">
+    </div>
+</section>
+
+<section class="contact" id="iletisim">
+    <p class="subtitle">YENİ TARZIN SENİ BEKLİYOR</p>
+    <h2>Randevu Oluştur</h2>
+    <p>Randevu formunun örnek kullanımını inceleyin.</p>
+
+    <form id="bookingForm">
+        <input id="customerName" type="text"
+               placeholder="Adınız" aria-label="Adınız" required>
+
+        <select id="service" aria-label="Hizmet seçiniz" required>
+            <option value="">Hizmet seçiniz</option>
+            <option>Saç Kesimi</option>
+            <option>Sakal Bakımı</option>
+            <option>Premium Paket</option>
+        </select>
+
+        <input id="date" type="date"
+               aria-label="Randevu tarihi" required>
+
+        <button type="submit">Demo Randevu Talebi</button>
+    </form>
+
+    <p class="demo-note">
+        Demo web sitesidir. Gerçek randevu alınmamaktadır.
+    </p>
+
+    <div class="business-info">
+        <h3>Çalışma Saatleri</h3>
+        <p>Pazartesi – Cumartesi: 09.00 – 21.00</p>
+        <p>Pazar: Kapalı</p>
+        <p>📍 Konum bilgisi demo için eklenmemiştir.</p>
+    </div>
+</section>
+
+<footer>
+    <a href="#anasayfa" class="logo">VELVET<span>BARBER.</span></a>
+    <p>Stilinizi bir üst seviyeye taşıyın.</p>
+    <p>© 2026 Velvet Barber — Demo Proje</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
